@@ -26,4 +26,3 @@ Unlike Python where you can directly define variables like
    let snake = "long";
     snake = "small";
     console.log(snake); // small
-    ```
