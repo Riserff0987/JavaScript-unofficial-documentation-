@@ -1,8 +1,19 @@
-# JavaScript-unofficial-documentation-
-JavaScript unofficial documentation all im maintaing it in free time
-<br>
-Who I am??
-I am Tanish, currently a student who loves programming and if you are here for learning a programming, then you may find this documentation relatable. You may find it that this documentation is constantly relating JavaScript to Python because actually I'm doing it so because we all learnt a little bit Python in school. This Documentation may have bugs, can be outdated, or/is inaccurate at certain points.
-**You're free to open issues, fork it and fix it yourself or open pull requests.**
-<br>
-A note for law enforcements and some people incase if you need it: As the title says, this is not a official documentation of JavaScript. I am maintaining all this in free time and have no contact with ECMA engineers or any other organisations that maintains JavaScript or maintains it's own official documentation. All the goal of this is just for beginner learners like me to understand JavaScript better and discussing why this works.
+JavaScript Unofficial Documentation
+
+Unofficial JavaScript notes maintained in my free time, focused on helping beginners understand why things work.
+
+Who I Am
+
+I am Tanish, a student who loves programming. If you are learning to code, you might find these notes relatable. I compare JavaScript to Python throughout because most of us learned at least a little Python in school.
+
+Contributing
+
+These notes may contain bugs, outdated details, or mistakes. You are free to open an issue, fork the repository and fix things yourself, or submit a pull request.
+
+Disclaimer
+
+This is an independent, unofficial project maintained in my free time. I have no connection with Ecma International, TC39, or any organization that maintains JavaScript or its official documentation. The goal is simply to help learners like me understand JavaScript better and talk through why it behaves the way it does.
+
+License
+
+MIT License
