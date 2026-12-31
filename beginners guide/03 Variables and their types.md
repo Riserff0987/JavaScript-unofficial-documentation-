@@ -27,5 +27,7 @@ Unlike Python where you can directly define variables like
   ``` javascript 
   let snake = "long";
    snake = "small";
-   console.log("snake")```
+   console.log("snake");
+   
+  
    
