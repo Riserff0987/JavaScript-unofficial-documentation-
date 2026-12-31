@@ -33,3 +33,15 @@ const:
 ```javascript 
 const snake = "long";
 console.log(snake); // long
+```
+Now if you try to change the variable later in a `const` like we do in a `let` situation
+```javascript
+const snake = "long";
+console.log(snake)
+snake = "small"; // it will throw an error
+```
+Note:
+For typing words or paragraphs, you need to use strings `""` and for numbers you should not use strings and type directly for ex
+```javascript
+let icecream = 2;
+```
