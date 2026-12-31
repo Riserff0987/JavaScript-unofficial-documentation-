@@ -24,13 +24,8 @@ Unlike Python where you can directly define variables like
    Think of it like your political vote. Once you voted a politician, you can't take your vote back or vote to someone else after voting.
    let us understand both of them with actual examples.
    let:
-    ``` javascript
-let snake = "long";
-snake = "small";
-console.log(snake); // small```
-const:
-```
-const birthYear = 2013;
-console.log(birthYear); // 2013
-```
-
+  ``` javascript 
+  let snake = "long";
+   snake = "small";
+   console.log("snake")```
+   
