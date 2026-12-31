@@ -29,3 +29,7 @@ let snake = "long";
 snake = "small";
 console.log(snake); // small
 ```
+const:
+```javascript 
+const snake = "long";
+console.log(snake); // long
